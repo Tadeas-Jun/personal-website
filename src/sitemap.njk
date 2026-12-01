@@ -1,5 +1,6 @@
 ---
 permalink: /sitemap.xml
+baseUrl: https://tadeasjun.com
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="utf-8"?>
@@ -8,7 +9,7 @@ eleventyExcludeFromCollections: true
     {% for page in loopThrough %}
        {% if not page.data.draft %}
         <url>
-            <loc>{{ site.url }}{{ page.url | url }}</loc>
+            <loc>{{ baseUrl }}{{ page.url | url }}</loc>
             <lastmod>{{ page.date.toISOString() }}</lastmod>
             <changefreq>{{ page.data.changeFreq if page.data.changeFreq else "monthly" }}</changefreq>
         </url>
@@ -17,7 +18,7 @@ eleventyExcludeFromCollections: true
     {% for technology in collections.technology %}
         {% if technology.content | trim %}
          <url>
-            <loc>{{ site.url }}{{ technology.url | url }}</loc>
+            <loc>{{ baseUrl }}{{ technology.url | url }}</loc>
             <lastmod>{{ technology.date.toISOString() }}</lastmod>
             <changefreq>{{ technology.data.changeFreq if technology.data.changeFreq else "monthly" }}</changefreq>
         </url>

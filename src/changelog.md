@@ -10,6 +10,15 @@ This page documents changes made on this website. It's mostly meant just for my 
 
 ---
 
+## 2026.15
+*2026-12-01*
+
+Minor changes:
+ - Added full URL to pages in the sitemap.
+
+`/now`:
+ - Added the `/now` page for December 2026.
+
 ## 2026.14
 *2026-11-01*
 

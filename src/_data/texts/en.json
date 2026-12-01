@@ -299,6 +299,10 @@
 					"november2026": {
 						"title": "November 2026",
 						"content": "This November, my main focus will be my Master's thesis, which has its deadline at the end of the month. Most of my other projects are partly on hiatus, at least until I need to procrastinate on writing."
+					},
+					"december2026": {
+						"title": "December 2026",
+						"content": "Last month, I finished my Master's thesis! This December, I would like to take stock of the past year and plan what I want to do in the next one. For Art Prompts, I want to write a few more automated tests and add a new category of prompts. On this website, I would like to finish the past few `/pages` pages. And finally, I'd like to take a few days to update HKSkins, my Hollow Knight website. Happy holidays!"
 					}
 				},
 				"accounts": {
