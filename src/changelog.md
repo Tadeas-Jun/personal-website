@@ -10,6 +10,12 @@ This page documents changes made on this website. It's mostly meant just for my 
 
 ---
 
+## 2026.16
+*2026-12-25*
+
+Minor changes:
+ - Fixed broken English CV.
+
 ## 2026.15
 *2026-12-01*
 
